@@ -1,28 +1,36 @@
-Transmission
----
 
-A Fast, Easy, and Free BitTorrent Client as Docker image based on Alpine Linux.
+# Transmission
 
-Official website: <http://www.transmissionbt.com>  
-GitHub repository: <https://github.com/magna-z/docker-transmission>  
-DockerHub image: <https://hub.docker.com/r/magnaz/transmission>
+A fast, easy, and free BitTorrent client packaged as a lightweight Docker image based on Alpine Linux.
 
-![](https://img.shields.io/github/stars/magna-z/docker-transmission)
-![](https://img.shields.io/github/forks/magna-z/docker-transmission)
+[Official website](https://transmissionbt.com/) · [GitHub](https://github.com/magna-z/docker-transmission) · [Docker Hub](https://hub.docker.com/r/magnaz/transmission) · [All tags](https://hub.docker.com/r/magnaz/transmission/tags)
 
-![](https://img.shields.io/docker/stars/magnaz/transmission)
-![](https://img.shields.io/docker/pulls/magnaz/transmission)
+## Supported platforms
 
-Blocklists on GitHub gists: <https://gist.github.com/shmup/29566c5268569069c256>
+`linux/amd64` · `linux/arm64` · `linux/arm/v7`
 
-### Available platforms
-- **linux/amd64**
-- **linux/arm64**
-- **linux/arm/v7**
+## Available images
 
-### Available tags
-#### 4.X
-- **v4.1.2**,  **4.1.2**, **latest** | ![](https://img.shields.io/docker/image-size/magnaz/transmission/4.1.2)
-- **v4.0.6**,  **4.0.6** | ![](https://img.shields.io/docker/image-size/magnaz/transmission/4.0.6)
-- **v4.0.4**,  **4.0.4** | ![](https://img.shields.io/docker/image-size/magnaz/transmission/4.0.4)
-- **v4.0.3**, **4.0.3** | ![](https://img.shields.io/docker/image-size/magnaz/transmission/4.0.3)
+| Branch | Transmission version | Docker tags | Image size |
+|:---|:---|:---|:---|
+| **4.1** | **4.1.4** | `v4.1.4` `4.1.4` `latest` | ![Size](https://img.shields.io/docker/image-size/magnaz/transmission/4.1.4?label=%20) |
+| | 4.1.2 | `v4.1.2` `4.1.2` | ![Size](https://img.shields.io/docker/image-size/magnaz/transmission/4.1.2?label=%20) |
+| **4.0** | **4.0.6** | `v4.0.6` `4.0.6` | ![Size](https://img.shields.io/docker/image-size/magnaz/transmission/4.0.6?label=%20) |
+| | 4.0.4 | `v4.0.4` `4.0.4` | ![Size](https://img.shields.io/docker/image-size/magnaz/transmission/4.0.4?label=%20) |
+| | 4.0.3 | `v4.0.3` `4.0.3` | ![Size](https://img.shields.io/docker/image-size/magnaz/transmission/4.0.3?label=%20) |
+
+The `latest` tag currently points to Transmission **4.1.4**.
+
+## Quick start
+
+Pull the latest image:
+
+```bash
+docker pull magnaz/transmission:latest
+```
+
+Pull a specific version:
+
+```bash
+docker pull magnaz/transmission:v4.1.4
+```
